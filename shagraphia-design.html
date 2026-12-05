@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shagraphia Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Inter:wght@100..900&family=Montserrat:wght@100..900&family=Raleway:wght@100..900&family=Lexend:wght@100..900&family=Fraunces:wght@100..900&family=Unbounded:wght@200..900&family=Syne:wght@400..800&family=Playfair+Display:wght@400..900&family=Space+Grotesk:wght@300..700&family=Dancing+Script:wght@400..700&family=Monoton&family=Pacifico&family=Abril+Fatface&family=Bebas+Neue&family=Permanent+Marker&family=Righteous&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F6F4FB;--ink:#1B1530;--card:#fff;--line:#E3DEF0;--muted:#655E7C;--acc:#E8226B;--acc2:#5B3DF5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12101C;--ink:#F1EEFA;--card:#1C1930;--line:#2D2947;--muted:#A9A2C4;--acc:#FF5C9A;--acc2:#8B76FF}}
+:root[data-theme="dark"]{--bg:#12101C;--ink:#F1EEFA;--card:#1C1930;--line:#2D2947;--muted:#A9A2C4;--acc:#FF5C9A;--acc2:#8B76FF}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.5 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:10px 14px;scrollbar-width:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:500;font-size:14px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+header{padding:64px 18px 40px;max-width:1100px;margin:auto}
+h1{font:800 clamp(52px,17vw,150px)/.95 Outfit,sans-serif;letter-spacing:-.03em;animation:w 2.6s ease-out both}
+@keyframes w{from{font-weight:100}to{font-weight:800}}
+@media(prefers-reduced-motion:reduce){h1{animation:none}}
+header p{margin-top:18px;max-width:46ch;color:var(--muted);font-size:18px}
+section{max-width:1100px;margin:auto;padding:48px 18px 8px}
+h2{font:700 clamp(28px,6vw,42px)/1.1 Outfit,sans-serif;letter-spacing:-.02em}
+.sub{color:var(--muted);margin:6px 0 22px;max-width:60ch}
+h3{font:600 17px Outfit,sans-serif;margin:22px 0 8px}
+.g{display:grid;gap:10px}
+.sws{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.sw{border:0;border-radius:10px;padding:10px;min-height:88px;text-align:left;cursor:pointer;font:inherit;display:flex;flex-direction:column;justify-content:flex-end}
+.sw b{font-size:14px}.sw span{font-size:11px;opacity:.85}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.fc h3{margin-top:0}
+.row{display:grid;grid-template-columns:92px 1fr;gap:10px;align-items:baseline;padding:5px 0;border-top:1px solid var(--line)}
+.row small{color:var(--muted);font-size:12px}.row div{font-size:22px;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.chip small{display:block;color:var(--muted);font:12px Inter,sans-serif}
+.logos{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.lg{border-radius:14px;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:12px;font-size:clamp(26px,7vw,36px);line-height:1.1;overflow:hidden;border:1px solid var(--line)}
+.cap{font-size:13px;color:var(--muted);margin-top:6px}
+.mks{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.mk{position:relative;height:260px;border-radius:14px;display:grid;place-items:center;overflow:hidden;border:1px solid var(--line)}
+.bc{position:absolute;width:150px;height:90px;border-radius:8px;padding:10px;font:700 15px Outfit,sans-serif;box-shadow:0 6px 18px #0003}
+.ph{width:112px;height:216px;border:6px solid #111;border-radius:24px;background:linear-gradient(160deg,#5B3DF5,#FF3D81);padding:14px 10px;color:#fff;font:700 15px Outfit,sans-serif;box-shadow:0 10px 24px #0004}
+.ph i{display:block;height:8px;border-radius:4px;background:#fff6;margin-top:8px}
+.bx{position:relative;width:160px;height:120px;background:linear-gradient(135deg,#FF3D81,#FF9A3D);border-radius:4px;display:grid;place-items:center;color:#fff;font:800 20px Outfit,sans-serif;margin-top:28px;box-shadow:0 10px 20px #0003}
+.bx::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:30px;background:#c4224f;clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
+.tt{position:relative;width:140px;height:160px;background:#F3E9D2;border-radius:4px;display:grid;place-items:center;color:#222;font:italic 700 20px Fraunces,serif;margin-top:50px;box-shadow:0 10px 20px #0003}
+.tt::before{content:"";position:absolute;left:30px;right:30px;bottom:100%;height:60px;border:7px solid #F3E9D2;border-bottom:0;border-radius:60px 60px 0 0}
+.pos{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.po{aspect-ratio:3/4;border-radius:12px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.po b{display:block;font-size:clamp(28px,8vw,40px);line-height:1}.po span{margin-top:8px;font:500 14px Outfit,sans-serif}
+.grs{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.gr{border:0;border-radius:14px;height:130px;color:#fff;text-align:left;padding:12px;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;font:inherit;text-shadow:0 1px 6px #0006}
+.gr b{font-family:Outfit,sans-serif}.gr span{font-size:12px}
+.ics{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+.ic{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 6px;color:var(--ink);cursor:pointer;display:grid;gap:6px;justify-items:center;font:12px Inter,sans-serif}
+.ic svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sz{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+.sz td,.sz th{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+.sz th{font:600 14px Outfit,sans-serif;background:var(--line)}
+.bxr{display:inline-block;border:2px solid var(--acc2);border-radius:2px;vertical-align:middle}
+.tw{overflow-x:auto}
+footer{max-width:1100px;margin:60px auto 40px;padding:0 18px;color:var(--muted);font-size:14px}
+#t{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+#t.on{opacity:1}
+</style>
+</head>
+<body>
+<nav>
+<a href="#reng">Rənglər</a><a href="#font">Şriftlər</a><a href="#loqo">Loqolar</a><a href="#mockup">Mockup</a><a href="#gradient">Gradient</a><a href="#icon">İkonlar</a><a href="#poster">Posterlər</a><a href="#olcu">Ölçülər</a>
+</nav>
+<header>
+<h1>Shagraphia Design</h1>
+<p>Qrafik dizayn üçün rəng, şrift, loqo, mockup və ölçü kitabxanası. Kopyalamaq üçün istənilən kartın üstünə toxun.</p>
+</header>
+
+<section id="reng">
+<h2>Rənglər</h2>
+<p class="sub">12 rəng ailəsi, hər biri açıqdan tünd olana qədər 9 ton. Hər tonun HEX və RGB kodu var.</p>
+<div id="cols"></div>
+</section>
+
+<section id="font">
+<h2>Şriftlər</h2>
+<p class="sub">Bütün çəkilər: Thin-dən Black-ə qədər. Dünyadakı bütün şriftləri bir səhifəyə sığdırmaq mümkün deyil, ona görə ən işlək ailələr burada, qalanı Google Fonts-dadır.</p>
+<div id="fonts"></div>
+<h3>Başlıq və display şriftləri</h3>
+<div class="chips" id="more"></div>
+<p class="sub" style="margin-top:14px"><a href="https://fonts.google.com" style="color:var(--acc2)">fonts.google.com</a> saytında minlərlə pulsuz şrift var.</p>
+</section>
+
+<section id="loqo">
+<h2>Loqo üslubları</h2>
+<p class="sub">Hər sahə üçün ayrı xarakterli şrift və rəng.</p>
+<div class="g logos" id="logos"></div>
+</section>
+
+<section id="mockup">
+<h2>Mockuplar</h2>
+<p class="sub">Brendi real məhsulda göstərmək üçün dörd əsas format.</p>
+<div class="g mks">
+<div><div class="mk" style="background:#E9E3F7"><div class="bc" style="background:linear-gradient(135deg,#5B3DF5,#FF3D81);color:#fff;transform:rotate(-9deg) translate(-26px,-18px)">Shagraphia</div><div class="bc" style="background:#fff;color:#1B1530;transform:rotate(6deg) translate(26px,26px)">Şəms<br><span style="font:400 11px Inter">Qrafik dizayner</span></div></div><p class="cap">Vizit kartı</p></div>
+<div><div class="mk" style="background:#FFE9D6"><div class="ph">Shagraphia<i></i><i style="width:70%"></i><i style="width:85%"></i></div></div><p class="cap">Telefon ekranı</p></div>
+<div><div class="mk" style="background:#DDF3EE"><div class="bx">Marka</div></div><p class="cap">Qablaşdırma qutusu</p></div>
+<div><div class="mk" style="background:#FFF3B8"><div class="tt">Aurum</div></div><p class="cap">Parça çanta</p></div>
+</div>
+</section>
+
+<section id="gradient">
+<h2>Brend qradiyentləri</h2>
+<p class="sub">Hər brend tipinə uyğun rəng keçidi. Toxunanda CSS kodu kopyalanır.</p>
+<div class="g grs" id="grads"></div>
+</section>
+
+<section id="icon">
+<h2>İkonlar</h2>
+<p class="sub">Eyni xətt qalınlığında 14 ikon. Toxunanda SVG kodu kopyalanır.</p>
+<div class="g ics" id="icons"></div>
+</section>
+
+<section id="poster">
+<h2>Yaradıcı posterlər</h2>
+<p class="sub">Qısa, güclü mətnlər: Azərbaycanca və ingiliscə.</p>
+<div class="g pos">
+<div class="po" style="background:linear-gradient(160deg,#FF3D81,#FF9A3D);color:#fff"><b style="font-family:Unbounded;font-weight:800">Rəngi dinlə.</b><span>Listen to color.</span></div>
+<div class="po" style="background:radial-gradient(circle at 30% 28%,#FF3D81 0 22%,transparent 23%),radial-gradient(circle at 72% 52%,#FFD23F 0 14%,transparent 15%),#111;color:#fff"><b style="font-family:Syne;font-weight:800">Nöqtə. Xətt. Forma.</b><span>Dot. Line. Shape.</span></div>
+<div class="po" style="background:#FFE14D;color:#111"><b style="font-family:'Permanent Marker'">Sıfırdan başla.</b><span>Start from zero.</span></div>
+<div class="po" style="background:linear-gradient(#0F0C29,#302B63);color:#FF4FD8"><b style="font-family:Monoton;font-weight:400">NEON</b><span style="color:#fff">Gecə dizayn edir. Night does the design.</span></div>
+</div>
+</section>
+
+<section id="olcu">
+<h2>Dizayn ölçü bələdçisi</h2>
+<p class="sub">Sosial şəbəkə ölçüləri piksellə, çap ölçüləri millimetrlə.</p>
+<div class="tw"><table class="sz" id="sizes"></table></div>
+</section>
+
+<footer>Shagraphia Design</footer>
+<div id="t" role="status"></div>
+
+<script>
+var T=document.getElementById('t'),tm;
+function say(m){T.textContent=m;T.classList.add('on');clearTimeout(tm);tm=setTimeout(function(){T.classList.remove('on')},1400)}
+function copy(s){
+  try{navigator.clipboard.writeText(s).then(function(){say('Kopyalandı: '+s.slice(0,28))},fb)}catch(e){fb()}
+  function fb(){try{var a=document.createElement('textarea');a.value=s;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();say('Kopyalandı: '+s.slice(0,28))}catch(e){say(s.slice(0,28))}}
+}
+function h2r(h,s,l){s/=100;l/=100;var a=s*Math.min(l,1-l);function f(n){var k=(n+h/30)%12;return l-a*Math.max(-1,Math.min(k-3,Math.min(9-k,1)))}return[f(0),f(8),f(4)].map(function(x){return Math.round(x*255)})}
+var fam=[['Qırmızı',0,85],['Narıncı',25,90],['Sarı',48,95],['Limon',80,75],['Yaşıl',140,65],['Firuzəyi',175,80],['Mavi',200,90],['Göy',225,80],['Bənövşəyi',270,70],['Çəhrayı',330,80],['Qəhvəyi',25,35],['Boz',230,6]];
+var L=[95,85,75,65,55,45,35,25,15],cols='';
+fam.forEach(function(f){
+  cols+='<h3>'+f[0]+'</h3><div class="g sws">';
+  L.forEach(function(l){
+    var r=h2r(f[1],f[2],l),hex='#'+r.map(function(x){return x.toString(16).padStart(2,'0')}).join('').toUpperCase(),rgb=r.join(', ');
+    cols+='<button class="sw" style="background:'+hex+';color:'+(l>58?'#111':'#fff')+'" data-c="'+hex+'  RGB '+rgb+'"><b>'+hex+'</b><span>RGB '+rgb+'</span></button>';
+  });
+  cols+='</div>';
+});
+document.getElementById('cols').innerHTML=cols;
+document.getElementById('cols').onclick=function(e){var b=e.target.closest('.sw');if(b)copy(b.dataset.c)};
+
+var W=[[100,'Thin'],[200,'ExtraLight'],[300,'Light'],[400,'Regular'],[500,'Medium'],[600,'SemiBold'],[700,'Bold'],[800,'ExtraBold'],[900,'Black']],fh='';
+['Outfit','Inter','Montserrat','Raleway','Lexend','Fraunces'].forEach(function(n){
+  fh+='<div class="fc"><h3>'+n+'</h3>';
+  W.forEach(function(w){fh+='<div class="row"><small>'+w[1]+' '+w[0]+'</small><div style="font-family:\''+n+'\',sans-serif;font-weight:'+w[0]+'">Dizayn Şəms Əə Ğğ Üü 123</div></div>'});
+  fh+='</div>';
+});
+document.getElementById('fonts').innerHTML=fh;
+document.getElementById('more').innerHTML=[['Unbounded','200–900'],['Syne','400–800'],['Playfair Display','400–900'],['Space Grotesk','300–700'],['Dancing Script','400–700'],['Bebas Neue','Regular'],['Abril Fatface','Regular'],['Pacifico','Regular'],['Righteous','Regular'],['Monoton','Regular'],['Permanent Marker','Regular'],['Archivo Black','Regular']].map(function(f){return '<div class="chip" style="font:600 24px \''+f[0]+'\',sans-serif">'+f[0]+'<small>'+f[1]+'</small></div>'}).join('');
+
+var lg=[['Qəhvə Evi','Pacifico',400,'#FFE8D6','#7A3E1D','','Kafe'],['MAISON','Abril Fatface',400,'#1D1B22','#F3E3C3','letter-spacing:.2em','Moda'],['nexora','Unbounded',700,'linear-gradient(135deg,#5B3DF5,#00D4FF)','#fff','','Texnologiya'],['IRONPEAK','Bebas Neue',400,'#FF4D00','#fff','letter-spacing:.08em;transform:skewX(-8deg)','İdman'],['VIBE','Monoton',400,'#1A0B3B','#FF4FD8','','Musiqi'],['Rəng Küçə','Permanent Marker',400,'#FFE14D','#111','transform:rotate(-4deg)','Street'],['aurum','Fraunces',300,'#0E2A24','#D9B864','letter-spacing:.3em','Lüks'],['Kiçik Dünya','Righteous',400,'#BDF0FF','#FF5C8A','','Uşaq'],['Lex &amp; Partners','Playfair Display',700,'#fff','#1B2A49','','Hüquq'],['yaşıl nəfəs','Dancing Script',700,'#E3F4D7','#2E7D32','','Təbiət'],['Kapital','Montserrat',800,'#0B3D91','#fff','letter-spacing:-.02em','Bank'],['FORMA/LAB','Syne',800,'#E9E9EE','#111','','Memarlıq']];
+document.getElementById('logos').innerHTML=lg.map(function(l){return '<div><div class="lg" style="background:'+l[3]+';color:'+l[4]+';font-family:\''+l[1]+'\',sans-serif;font-weight:'+l[2]+';'+l[5]+'">'+l[0]+'</div><p class="cap">'+l[6]+' · '+l[1]+'</p></div>'}).join('');
+
+var gd=[['Bank','#0B3D91,#2E86DE'],['Kafe','#6F4E37,#D2A679'],['Texnologiya','#5B3DF5,#00D4FF'],['Moda','#F9A8D4,#C084FC'],['Təbiət','#134E5E,#71B280'],['Gün batımı','#FF512F,#F09819'],['Okean','#00C6FB,#005BEA'],['Lüks','#1A1A1A,#D4AF37'],['Musiqi','#FC466B,#3F5EFB'],['Sağlamlıq','#11998E,#38EF7D'],['Uşaq','#FFD452,#FF8FB1'],['Gecə','#0F0C29,#302B63,#24243E']];
+document.getElementById('grads').innerHTML=gd.map(function(g){var c='linear-gradient(135deg, '+g[1].split(',').join(', ')+')';return '<button class="gr" style="background:'+c+'" data-c="background: '+c+';"><b>'+g[0]+'</b><span>'+g[1].split(',').join(' → ')+'</span></button>'}).join('');
+document.getElementById('grads').onclick=function(e){var b=e.target.closest('.gr');if(b)copy(b.dataset.c)};
+
+var ic=[['Ev','M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z M9 22V12h6v10'],['Axtarış','M11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16z M21 21l-4.35-4.35'],['Ürək','M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z'],['Ulduz','M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'],['Poçt','M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z M22 6l-10 7L2 6'],['Kamera','M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z M12 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'],['Qələm','M12 20h9 M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z'],['Qatlar','M12 2L2 7l10 5 10-5-10-5z M2 17l10 5 10-5 M2 12l10 5 10-5'],['Yüklə','M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4 M7 10l5 5 5-5 M12 15V3'],['İstifadəçi','M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z'],['Bildiriş','M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9 M13.73 21a2 2 0 0 1-3.46 0'],['Şəkil','M3 3h18v18H3z M8.5 8.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z M21 15l-5-5L5 21'],['Düz xətt','M3 12h18 M12 3v18'],['Dairə','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z']];
+function svg(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>'}
+document.getElementById('icons').innerHTML=ic.map(function(i,k){return '<button class="ic" data-k="'+k+'">'+svg(i[1])+i[0]+'</button>'}).join('');
+document.getElementById('icons').onclick=function(e){var b=e.target.closest('.ic');if(b)copy(svg(ic[b.dataset.k][1]))};
+
+var sz=[['Instagram post','1080 × 1080 px',1080,1080],['Instagram portret','1080 × 1350 px',1080,1350],['Story / Reels','1080 × 1920 px',1080,1920],['YouTube thumbnail','1280 × 720 px',1280,720],['Facebook cover','820 × 312 px',820,312],['LinkedIn banner','1584 × 396 px',1584,396],['X header','1500 × 500 px',1500,500],['Behance cover','808 × 632 px',808,632],['Loqo','1000 × 1000 px',1,1],['Favicon','512 × 512 px',1,1],['A3','297 × 420 mm · 3508 × 4961 px',297,420],['A4','210 × 297 mm · 2480 × 3508 px',210,297],['A5','148 × 210 mm · 1748 × 2480 px',148,210],['Vizit kartı','90 × 50 mm · 1063 × 591 px',90,50],['Poster','500 × 700 mm',500,700],['Flyer DL','99 × 210 mm',99,210]];
+document.getElementById('sizes').innerHTML='<tr><th>Format</th><th>Ölçü</th><th>Nisbət</th></tr>'+sz.map(function(s){var m=Math.max(s[2],s[3]),w=Math.max(6,Math.round(s[2]/m*40)),h=Math.max(6,Math.round(s[3]/m*40));return '<tr><td>'+s[0]+'</td><td>'+s[1]+'</td><td><span class="bxr" style="width:'+w+'px;height:'+h+'px"></span></td></tr>'}).join('');
+</script>
+</body>
+</html>
